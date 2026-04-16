@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 ╔══════════════════════════════════════════════════════════════╗
-║           SQLi FINGERPRINTER  —  by Z33                      ║
-║       github.com/yourhandle/sqli-fingerprinter               ║
+║           SQLi FINGERPRINTER  —  by 0xZ33                    ║
+║       github.com/Zeeshanafridai/sqli-fingerprinter           ║
 ╚══════════════════════════════════════════════════════════════╝
 
 The deepest SQLi scanner you'll ever use.
