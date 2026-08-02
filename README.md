@@ -30,7 +30,7 @@ Five detection techniques. Fourteen tamper modules. WAF fingerprinting for 15+ p
 ## Installation
 
 ```bash
-git clone https://github.com/yourhandle/sqli-fingerprinter
+git clone https://github.com/zeeshanafridai/sqli-fingerprinter
 cd sqli-fingerprinter
 python3 sqli_scan.py --help
 ```
